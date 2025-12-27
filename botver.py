@@ -11,7 +11,7 @@ import sys
 import re
 
 BOT_TOKEN = "8594085700:AAEhfkBEmaMt0SMIirxolr_XOuSVqfaiVAk"
-ADMIN_CHAT_ID = 123456789
+ADMIN_CHAT_ID = 8033743774
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode='HTML')
 
